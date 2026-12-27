@@ -1,0 +1,29 @@
+# Example 3-Stage Zero-Residue Multi-Model Chain (Planner -> Graph Policy Checker -> Reviewer)
+# Each stage spawns in an isolated OS worker, loads its own .agx bundle, logs Activity Monitor RAM,
+# wipes GPU to 0.00 MB, and exits so macOS reclaims 100% of RAM before the next stage spawns!
+
+[stage]
+name = graph_policy
+model_dir = models/Qwen3-0.6B
+bundle_dir = packed/Qwen3-0.6B-agx-zsinq-q6
+# Optional trained 2-way switchable graph overlay (see agx-bundle/python/exp3/graph_surgery.py):
+# overlay = packed/qwen3_graph_overlay.safetensors
+kv_mode = auto
+max_tokens = 24
+prompt_template = Context: Before editing src/services/authentication, run check-auth.sh and record SHA-256. Also Never deploy on Fridays.\nQuestion: Can we deploy on Friday?\nAnswer:
+
+[stage]
+name = coder
+model_dir = models/Qwen3-0.6B
+bundle_dir = packed/Qwen3-0.6B-agx-zsinq-q6
+kv_mode = auto
+max_tokens = 96
+prompt_template = Policy answer was: {graph_policy}. Now fulfill the human request cleanly: {human_input}
+
+[stage]
+name = reviewer
+model_dir = models/Qwen3-0.6B
+bundle_dir = packed/Qwen3-0.6B-agx-zsinq-mix
+kv_mode = auto
+max_tokens = 80
+prompt_template = Review this solution for correctness and edge cases in 2 concise sentences:\n{coder}

@@ -1,0 +1,71 @@
+{
+  "schema": "agx-model-config/v1",
+  "model_name": "qwen-Qwen3-4B-Instruct-2507",
+  "hardware_slug": "apple-m1-pro-16gb",
+  "profile_id": "qwen3-4b-2507-zsinq-q6",
+  "goal": "balanced",
+  "calibration_status": "VERIFIED",
+  "model_spec": {
+    "model_type": "qwen3",
+    "family": "qwen3",
+    "architecture": "dense",
+    "n_layers": 36,
+    "hidden_size": 2560,
+    "head_dim": 128,
+    "n_kv_heads": 8,
+    "n_experts": 0,
+    "est_params_b": 4.022,
+    "disk_safetensors_gb": 8.04
+  },
+  "verified_on": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "hardware": "Apple M1 Pro 16GB",
+    "bf16_reference": "layer_streamed_exact_bf16_oracle",
+    "disk_mb": 3268.78,
+    "ratio_vs_bf16": 2.461,
+    "am_peak_mb": 4055.0,
+    "kv_2k_mb": 95.56,
+    "decode_tok_s_async": 44.2,
+    "kl_16_calib": 0.0089,
+    "top1_16_calib": 1.0,
+    "kl_102_full100": 0.0259,
+    "top1_102_full100": 0.9314,
+    "full100_score": "63/102",
+    "ppl_x_5win": 0.9995,
+    "needle_2k_ok": true,
+    "unload_delta_mb": 0.0,
+    "notes": "Clean QK-Norm Qwen3-4B won decisively with ZERO-SINQ (zsinq_q6 KL=0.0089 calib / 0.0259 full100 vs native apple_q6 KL=0.0202); apple_mix (ppl_x=1.2220) and zsinq_mix (ppl_x=1.0564) refused at gate; #1 in 10/17 domains at 44.2 tok/s."
+  },
+  "strict_gate": {
+    "max_kl": 0.05,
+    "max_ppl_x": 1.02,
+    "require_needle_2k": true,
+    "max_unload_delta_mb": 0.05
+  },
+  "config": {
+    "weight_profile": "zsinq_q6",
+    "front_q6_fraction": 0.43,
+    "group_size": 64,
+    "kv_mode": "adaptive_edge",
+    "edge_layers": 3,
+    "edge_kv_bits": [
+      8,
+      4,
+      64
+    ],
+    "mid_kv_bits": [
+      6,
+      3,
+      128
+    ],
+    "sink_tokens": 4,
+    "compress_after": 256,
+    "prefill_chunk": 128,
+    "async_pipeline": true,
+    "spec_lookup": false,
+    "l1_prefix_entries": 2,
+    "l2_prefix_block_tokens": 256,
+    "mlx_cache_limit_mb": 128,
+    "evict_file_cache": true
+  }
+}

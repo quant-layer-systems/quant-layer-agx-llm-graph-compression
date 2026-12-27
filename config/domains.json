@@ -1,0 +1,23 @@
+{
+  "schema_version": "modeleffectiveness-domains/1.0.0-draft",
+  "domains": [
+    { "id": "agents_tool_use", "label": "Agents & Tool Use", "keywords": ["agent", "subagent", "tool", "mcp", "prompt", "orchestrat", "skill", "workflow"] },
+    { "id": "applied_math_numerics", "label": "Applied Math & Numerics", "keywords": ["matrix", "eigen", "solver", "numeric", "interpolat", "optimiz", "linear algebra", "calculus"] },
+    { "id": "backend", "label": "Backend", "keywords": ["api", "endpoint", "server", "http", "rest", "grpc", "service", "route", "middleware", "queue"] },
+    { "id": "cryptography_engineering", "label": "Cryptography Engineering", "keywords": ["ed25519", "dsse", "sha256", "signature", "cipher", "tls", "hmac", "spki", "merkle", "encrypt", "tee"] },
+    { "id": "data_analysis_bi", "label": "Data Analysis & BI", "keywords": ["dashboard", "kpi", "cohort", "funnel", "chart", "bi", "metric", "analytics", "pandas"] },
+    { "id": "data_engineering_sql", "label": "Data Engineering & SQL", "keywords": ["sql", "sqlite", "postgres", "migration", "etl", "schema", "warehouse", "parquet", "index"] },
+    { "id": "devops_infrastructure", "label": "DevOps & Infrastructure", "keywords": ["docker", "compose", "kubernetes", "ci", "deploy", "launchd", "systemd", "terraform", "nginx", "infra"] },
+    { "id": "documentation_engineering", "label": "Documentation Engineering", "keywords": ["readme", "docs", "markdown", "documentation", "changelog", "guide", "spec"] },
+    { "id": "embedded_microcontrollers", "label": "Embedded & Microcontrollers", "keywords": ["esp32", "stm32", "firmware", "gpio", "i2c", "spi", "uart", "rtos", "arduino", "mcu"] },
+    { "id": "frontend", "label": "Frontend", "keywords": ["tsx", "jsx", "css", "html", "solidjs", "react", "vue", "ui", "sidebar", "tui", "layout", "browser"] },
+    { "id": "healthcare_informatics", "label": "Healthcare Informatics", "keywords": ["fhir", "hl7", "dicom", "ehr", "hipaa", "clinical", "patient", "icd-10"] },
+    { "id": "legal_document_engineering", "label": "Legal Document Engineering", "keywords": ["contract", "clause", "nda", "license", "gdpr", "compliance", "terms of service", "legal"] },
+    { "id": "ml_ai_engineering", "label": "ML/AI Engineering", "keywords": ["embedding", "transformer", "fine-tune", "inference", "training", "lora", "pytorch", "benchmark", "eval"] },
+    { "id": "quantitative_finance", "label": "Quantitative Finance", "keywords": ["nautilus", "backtest", "alpha", "sharpe", "orderbook", "ohlcv", "portfolio", "quant", "trading", "arbitrage"] },
+    { "id": "scientific_computing", "label": "Scientific Computing", "keywords": ["scipy", "simulation", "ode", "pde", "physics", "monte carlo", "fft", "scientific"] },
+    { "id": "security_engineering", "label": "Security Engineering", "keywords": ["security", "exploit", "redteam", "bypass", "sandbox", "symlink", "injection", "audit", "vulnerability", "hardening"] },
+    { "id": "systems_low_latency", "label": "Systems & Low-Latency", "keywords": ["rust", "cpp", "simd", "mmap", "lockfree", "epoll", "kqueue", "latency", "kernel", "allocator", "zerocopy"] },
+    { "id": "unclassified", "label": "Unclassified", "keywords": [] }
+  ]
+}

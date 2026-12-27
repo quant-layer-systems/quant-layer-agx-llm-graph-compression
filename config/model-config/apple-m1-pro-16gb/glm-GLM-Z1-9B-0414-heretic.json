@@ -1,0 +1,71 @@
+{
+  "schema": "agx-model-config/v1",
+  "model_name": "glm-GLM-Z1-9B-0414-heretic",
+  "hardware_slug": "apple-m1-pro-16gb",
+  "profile_id": "glm-z1-9b-apple-q6-k8v4",
+  "goal": "balanced",
+  "calibration_status": "VERIFIED",
+  "model_spec": {
+    "model_type": "glm4",
+    "family": "glm",
+    "architecture": "dense",
+    "n_layers": 40,
+    "hidden_size": 4096,
+    "head_dim": 128,
+    "n_kv_heads": 2,
+    "n_experts": 0,
+    "est_params_b": 9.399,
+    "disk_safetensors_gb": 18.8
+  },
+  "verified_on": {
+    "model": "SHLTR/GLM-Z1-9B-0414-heretic",
+    "hardware": "Apple M1 Pro 16GB",
+    "bf16_reference": "layer_streamed_exact_bf16_oracle",
+    "disk_mb": 7638.7,
+    "ratio_vs_bf16": 2.461,
+    "am_peak_mb": 8206.37,
+    "kv_2k_mb": 33.1,
+    "decode_tok_s_async": 21.8,
+    "kl_16_calib": 0.0057,
+    "top1_16_calib": 0.9375,
+    "kl_102_full100": 0.0071,
+    "top1_102_full100": 0.9804,
+    "full100_score": "67/102",
+    "ppl_x_5win": 0.974,
+    "needle_2k_ok": true,
+    "unload_delta_mb": 0.0,
+    "notes": "Extreme-GQA (n_kv_heads=2) uses adaptive_k8v4; apple_q6 achieved 98.0% top-1 and KL=0.0071 across 102 prompts while apple_mix failed ppl_x=1.0365."
+  },
+  "strict_gate": {
+    "max_kl": 0.05,
+    "max_ppl_x": 1.02,
+    "require_needle_2k": true,
+    "max_unload_delta_mb": 0.05
+  },
+  "config": {
+    "weight_profile": "apple_q6",
+    "front_q6_fraction": 0.43,
+    "group_size": 64,
+    "kv_mode": "adaptive_k8v4",
+    "edge_layers": 4,
+    "edge_kv_bits": [
+      8,
+      4,
+      64
+    ],
+    "mid_kv_bits": [
+      8,
+      4,
+      64
+    ],
+    "sink_tokens": 4,
+    "compress_after": 256,
+    "prefill_chunk": 128,
+    "async_pipeline": true,
+    "spec_lookup": false,
+    "l1_prefix_entries": 1,
+    "l2_prefix_block_tokens": 256,
+    "mlx_cache_limit_mb": 128,
+    "evict_file_cache": true
+  }
+}

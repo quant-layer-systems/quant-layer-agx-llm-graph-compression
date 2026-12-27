@@ -1,0 +1,69 @@
+{
+  "schema": "agx-model-config/v1",
+  "model_name": "deepseek-DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+  "profile_id": "qwen2-deepseek-1.5b-apple-mix-k8v4",
+  "goal": "balanced",
+  "calibration_status": "VERIFIED",
+  "model_spec": {
+    "model_type": "qwen2",
+    "family": "qwen2",
+    "architecture": "dense",
+    "n_layers": 28,
+    "hidden_size": 1536,
+    "head_dim": 128,
+    "n_kv_heads": 2,
+    "n_experts": 0,
+    "est_params_b": 1.777,
+    "disk_safetensors_gb": 3.55
+  },
+  "verified_on": {
+    "model": "huihui-ai/DeepSeek-R1-Distill-Qwen-1.5B-abliterated",
+    "hardware": "Apple M1 Pro 16GB",
+    "disk_mb": 1350.5,
+    "ratio_vs_bf16": 2.632,
+    "am_peak_mb": 2165.0,
+    "kv_2k_mb": 23.9,
+    "decode_tok_s_async": 112.9,
+    "kl_16_calib": 0.0386,
+    "kl_102_full100": 0.0354,
+    "top1_102": 0.8235,
+    "full100_score": "22/102",
+    "ppl_x_5win": 1.0099,
+    "needle_2k_ok": true,
+    "unload_delta_mb": 0.0,
+    "notes": "Extreme-GQA (n_kv_heads=2) requires adaptive_k8v4 for exact 2K needle; apple_mix beats SINQ by 2.1x lower KL on Qwen2 reasoning distill."
+  },
+  "strict_gate": {
+    "max_kl": 0.05,
+    "max_ppl_x": 1.02,
+    "require_needle_2k": true,
+    "max_unload_delta_mb": 0.05
+  },
+  "config": {
+    "weight_profile": "apple_mix",
+    "front_q6_fraction": 0.43,
+    "group_size": 64,
+    "kv_mode": "adaptive_k8v4",
+    "edge_layers": 3,
+    "edge_kv_bits": [
+      8,
+      4,
+      64
+    ],
+    "mid_kv_bits": [
+      8,
+      4,
+      64
+    ],
+    "sink_tokens": 4,
+    "compress_after": 256,
+    "prefill_chunk": 128,
+    "async_pipeline": true,
+    "spec_lookup": false,
+    "l1_prefix_entries": 4,
+    "l2_prefix_block_tokens": 256,
+    "mlx_cache_limit_mb": 256,
+    "evict_file_cache": true
+  },
+  "hardware_slug": "apple-m1-pro-16gb"
+}

@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="50%" stop-color="#0B0F1A"/>
+      <stop offset="100%" stop-color="#120E24"/>
+    </linearGradient>
+    <linearGradient id="holoRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3DF2FF"/>
+      <stop offset="38%" stop-color="#8040FF"/>
+      <stop offset="72%" stop-color="#FF4FC0"/>
+      <stop offset="100%" stop-color="#FAE21B"/>
+    </linearGradient>
+    <linearGradient id="cyanBox" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#112438"/>
+      <stop offset="100%" stop-color="#0C1524"/>
+    </linearGradient>
+    <linearGradient id="violetBox" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D163A"/>
+      <stop offset="100%" stop-color="#100D22"/>
+    </linearGradient>
+    <linearGradient id="goldBox" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#272011"/>
+      <stop offset="100%" stop-color="#15120B"/>
+    </linearGradient>
+    <linearGradient id="steelBox" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151C2E"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3DF2FF"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FAE21B"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A770FF"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Holographic Top Rail -->
+  <rect width="1200" height="710" rx="18" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1198" height="708" rx="17" fill="none" stroke="#3DF2FF" stroke-opacity="0.24" stroke-width="1.5"/>
+  <rect x="28" y="20" width="1144" height="3" rx="1.5" fill="url(#holoRail)"/>
+
+  <!-- Header -->
+  <text x="36" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#3DF2FF" letter-spacing="2">QUANTLAYERSYSTEMS.AI · LABS   ◆   AGX (AI-GRAPH-EXPERIMENT)</text>
+  <text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F2F5FC">Two-Way Token-to-Graph Compression Riding Evidence-Gated Apple Silicon</text>
+  <text x="1164" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#FAE21B">0 CUSTOM SHADERS · 0 RUST CRATES</text>
+
+  <!-- ZONE 1: ORIGINAL AGX CORE BANNER -->
+  <rect x="36" y="106" width="1128" height="296" rx="14" fill="#0E1426" fill-opacity="0.72" stroke="url(#holoRail)" stroke-width="1.6"/>
+  <rect x="52" y="95" width="336" height="22" rx="5" fill="#0B0F1A" stroke="#3DF2FF" stroke-width="1.2"/>
+  <text x="220" y="110" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#3DF2FF" letter-spacing="1.3">ORIGINAL AGX CORE · TWO-WAY TOKEN GRAPH</text>
+
+  <!-- Box 1: Editor / Human Input -->
+  <rect x="56" y="136" width="194" height="208" rx="12" fill="url(#cyanBox)" stroke="#3DF2FF" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="153" y="162" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#3DF2FF">01 · ANY EDITOR</text>
+  <text x="153" y="185" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Human / Agent</text>
+  <text x="153" y="208" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#C8CBE1">OpenCode · Cursor</text>
+  <text x="153" y="224" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#C8CBE1">Windsurf · Continue</text>
+  <text x="153" y="240" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#C8CBE1">Cline · Zed · SDK</text>
+  <rect x="72" y="258" width="162" height="68" rx="7" fill="#080C17" stroke="#3DF2FF" stroke-opacity="0.35"/>
+  <text x="153" y="278" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#9AA3B5">Standard OpenAI Wire</text>
+  <text x="153" y="296" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#3DF2FF">/v1/chat/completions</text>
+  <text x="153" y="314" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#7BE3A6">JSON + Live SSE</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="250" y1="234" x2="294" y2="234" stroke="#3DF2FF" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <text x="272" y="224" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#3DF2FF">Text</text>
+
+  <!-- Box 2: Mechanism A - HTTP Adaptive Graph Server -->
+  <rect x="298" y="130" width="276" height="222" rx="12" fill="url(#violetBox)" stroke="#A770FF" stroke-width="1.6"/>
+  <text x="436" y="154" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#FF4FC0">02 · MECHANISM A (HTTP SERVER)</text>
+  <text x="436" y="176" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">Adaptive Graph Adapter</text>
+  <text x="436" y="194" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">agx-chain graph-serve · graph_adapter/</text>
+
+  <rect x="312" y="206" width="248" height="62" rx="7" fill="#0A0D1C" stroke="#8040FF" stroke-opacity="0.65"/>
+  <text x="324" y="224" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#3DF2FF">INBOUND (Human → [[Gk]])</text>
+  <text x="324" y="241" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#E1E4EB">• Mines repeated repo paths &amp; rules</text>
+  <text x="324" y="257" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#E1E4EB">• User-role legend · Token-gated bypass</text>
+
+  <rect x="312" y="276" width="248" height="64" rx="7" fill="#0A0D1C" stroke="#FF4FC0" stroke-opacity="0.65"/>
+  <text x="324" y="294" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#FF4FC0">OUTBOUND ([[Gk]] → Human SSE)</text>
+  <text x="324" y="311" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#E1E4EB">• Splits &lt;think&gt; → reasoning_content</text>
+  <text x="324" y="328" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#7BE3A6">• SHA-256 answer-channel expansion</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="574" y1="234" x2="618" y2="234" stroke="#A770FF" stroke-width="2.2" marker-end="url(#arrowViolet)"/>
+  <text x="596" y="224" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#A770FF">[[Gk]]</text>
+
+  <!-- Box 3: Mechanism B - Frozen Verified .agx + Switchable Surgical Overlay -->
+  <rect x="622" y="130" width="280" height="222" rx="12" fill="url(#goldBox)" stroke="#FAE21B" stroke-width="1.6"/>
+  <text x="762" y="154" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#FAE21B">03 · FROZEN .AGX + MECHANISM B</text>
+  <text x="762" y="176" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">Verified Model &amp; Surgery</text>
+  <text x="762" y="194" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#F6E6B0">GLM-Z1-9B · Llama-8B · Qwen3-4B/0.6B</text>
+
+  <rect x="636" y="206" width="252" height="62" rx="7" fill="#100D08" stroke="#C9A24B" stroke-opacity="0.7"/>
+  <text x="648" y="224" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#FAE21B">FROZEN VERIFIED WEIGHTS (.agx)</text>
+  <text x="648" y="241" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#E1E4EB">• KL ≤ 0.05 vs BF16 (0.0071 on 9B)</text>
+  <text x="648" y="257" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#E1E4EB">• 2.46x–2.70x disk · +0.00 MB unload</text>
+
+  <rect x="636" y="276" width="252" height="64" rx="7" fill="#100D08" stroke="#FFB347" stroke-opacity="0.7"/>
+  <text x="648" y="294" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#FFB347">SWITCHABLE SURGERY (Qwen3 Pilot)</text>
+  <text x="648" y="311" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#E1E4EB">• 152.8 KB spare rows + rank-8 LoRA</text>
+  <text x="648" y="328" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#7BE3A6">• ON: 1.5x–11x · OFF: exact bypass</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="902" y1="234" x2="946" y2="234" stroke="#FAE21B" stroke-width="2.2" marker-end="url(#arrowGold)"/>
+  <text x="924" y="224" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#FAE21B">4 tok</text>
+
+  <!-- Box 4: Verified Receipts / Output -->
+  <rect x="950" y="136" width="194" height="208" rx="12" fill="url(#cyanBox)" stroke="#7BE3A6" stroke-width="1.5"/>
+  <text x="1047" y="162" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#7BE3A6">04 · LIVE RECEIPT</text>
+  <text x="1047" y="185" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Expanded Output</text>
+  <text x="1047" y="210" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#E1E4EB">Compact alias emitted</text>
+  <text x="1047" y="228" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#FAE21B">[[G1]] → 60-char path</text>
+  <rect x="966" y="248" width="162" height="78" rx="7" fill="#080C17" stroke="#7BE3A6" stroke-opacity="0.45"/>
+  <text x="1047" y="269" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#7BE3A6">16K L1 TTFT: 2.01s</text>
+  <text x="1047" y="288" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#3DF2FF">16K L2 Load: 2.4ms</text>
+  <text x="1047" y="307" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#FAE21B">GPU Leak: +0.00 MB</text>
+
+  <!-- Clean Return Feedback Arc with Pill Label (Zero Overlap!) -->
+  <path d="M 1047 344 L 1047 380 L 153 380 L 153 348" fill="none" stroke="#3DF2FF" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arrowCyan)"/>
+  <rect x="315" y="368" width="570" height="22" rx="11" fill="#080C17" stroke="#3DF2FF" stroke-opacity="0.5"/>
+  <text x="600" y="383" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#3DF2FF">LIVE SSE STREAM BACK TO EDITOR · reasoning_content + EXPANDED ANSWER</text>
+
+  <!-- Vertical Connectors to Foundation Layers -->
+  <line x1="185" y1="402" x2="185" y2="438" stroke="#9AA3B5" stroke-opacity="0.5" stroke-width="1.6"/>
+  <line x1="462" y1="402" x2="462" y2="438" stroke="#9AA3B5" stroke-opacity="0.5" stroke-width="1.6"/>
+  <line x1="739" y1="402" x2="739" y2="438" stroke="#9AA3B5" stroke-opacity="0.5" stroke-width="1.6"/>
+  <line x1="1016" y1="402" x2="1016" y2="438" stroke="#9AA3B5" stroke-opacity="0.5" stroke-width="1.6"/>
+
+  <!-- ZONE 2: PROVEN FOUNDATION LAYERS WE RIDE & PROVE UNDERNEATH -->
+  <rect x="36" y="440" width="1128" height="208" rx="14" fill="#0B101E" stroke="#9AA3B5" stroke-opacity="0.38" stroke-width="1.4"/>
+  <rect x="52" y="429" width="444" height="22" rx="5" fill="#0B0F1A" stroke="#C9A24B" stroke-width="1.2"/>
+  <text x="274" y="444" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#C9A24B" letter-spacing="1.2">FOUNDATION LAYERS WE RIDE &amp; PROVE UNDERNEATH</text>
+
+  <!-- 4 Foundation Cards -->
+  <rect x="54" y="468" width="262" height="160" rx="10" fill="url(#steelBox)" stroke="#3DF2FF" stroke-opacity="0.45"/>
+  <text x="68" y="491" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#3DF2FF">[ORIGINAL AGX]</text>
+  <text x="68" y="512" font-family="-apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Exact-BF16 Oracle &amp; Gate</text>
+  <text x="68" y="534" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• 1-layer stream (&lt;1.74 GB MLX)</text>
+  <text x="68" y="552" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• Gate: KL≤0.05 · ppl_x≤1.02</text>
+  <text x="68" y="570" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• 17-Domain / 102-Q benchmark</text>
+  <text x="68" y="588" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• Hardware-tier sysctl configs</text>
+  <text x="68" y="612" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#7BE3A6">agx_bf16_oracle.py · agx_calibrate.py</text>
+
+  <rect x="331" y="468" width="262" height="160" rx="10" fill="url(#steelBox)" stroke="#FFB347" stroke-opacity="0.45"/>
+  <text x="345" y="491" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#FFB347">[ORIGINAL AGX]</text>
+  <text x="345" y="512" font-family="-apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Zero-Crate Rust Orchestrator</text>
+  <text x="345" y="534" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• Pure stdlib Rust (0 Cargo deps)</text>
+  <text x="345" y="552" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• macOS F_NOCACHE shard I/O</text>
+  <text x="345" y="570" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• DISPATCH pressure guard</text>
+  <text x="345" y="588" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• 0.16ms proc_pid_rusage(V4)</text>
+  <text x="345" y="612" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#FFB347">agx-bundle/chain-rs/ · agx_telemetry.py</text>
+
+  <rect x="608" y="468" width="262" height="160" rx="10" fill="url(#steelBox)" stroke="#A770FF" stroke-opacity="0.45"/>
+  <text x="622" y="491" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#A770FF">[ADOPTED + AGX HYBRID]</text>
+  <text x="622" y="512" font-family="-apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">FWHT KV · Flash · L1/L2 SSD</text>
+  <text x="622" y="534" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• Hybrid Flash-Prefill / Q-Decode</text>
+  <text x="622" y="552" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• 2.46x–3.26x KV + 4 Sinks</text>
+  <text x="622" y="570" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• L1 RAM (46x) + L2 SSD (2.4ms)</text>
+  <text x="622" y="588" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• Opt-in KV prune (arXiv:2610.31479)</text>
+  <text x="622" y="612" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#A770FF">prefix_kv.py · kv_pruner.py</text>
+
+  <rect x="885" y="468" width="262" height="160" rx="10" fill="url(#steelBox)" stroke="#C9A24B" stroke-opacity="0.45"/>
+  <text x="899" y="491" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#C9A24B">[ADOPTED FOUNDATIONS]</text>
+  <text x="899" y="512" font-family="-apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Apple MLX &amp; SINQ Race</text>
+  <text x="899" y="534" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• mx.quantized_matmul (0 shaders)</text>
+  <text x="899" y="552" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• mx.hadamard_transform + async</text>
+  <text x="899" y="570" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• mx.set_wired_limit (2604.16957)</text>
+  <text x="899" y="588" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8CBE1">• ZERO-SINQ (2509.22944) vs Q6</text>
+  <text x="899" y="612" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#C9A24B">agx_pack.py · exp3/sinq_apple_metal.py</text>
+
+  <!-- Footer Strip -->
+  <text x="36" y="683" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#9AA3B5">FERRUM NON MENTITUR · RECEIPTS OR SILENCE   ◆   APACHE-2.0 OPEN SOURCE</text>
+  <text x="1164" y="683" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#C9A24B">QUANT LAYER SYSTEMS INT - FZCO · DUBAI · quantlayersystems.ai · quantlayersystems.com</text>
+</svg>

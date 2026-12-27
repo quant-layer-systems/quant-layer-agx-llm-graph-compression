@@ -1,0 +1,25 @@
+# Secrets & local scratch
+.env
+.env.*
+.scratch/
+
+# Local SQLite ledgers
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+
+# Python / Rust / OS build artifacts
+.venv/
+__pycache__/
+*.pyc
+target/
+node_modules/
+dist/
+.DS_Store
+
+# Raw checkpoints, packed bundles & calibration caches
+models/
+packed/
+refs/
+results/
+*.npy

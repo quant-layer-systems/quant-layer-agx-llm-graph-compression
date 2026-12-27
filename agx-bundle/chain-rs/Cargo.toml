@@ -1,0 +1,9 @@
+[package]
+name = "agx-chain"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-residue multi-model Apple Silicon chain orchestrator for .agx bundles"
+
+[[bin]]
+name = "agx-chain"
+path = "src/main.rs"

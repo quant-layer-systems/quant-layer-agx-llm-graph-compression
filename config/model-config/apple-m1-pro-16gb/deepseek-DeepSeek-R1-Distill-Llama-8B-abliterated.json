@@ -1,0 +1,71 @@
+{
+  "schema": "agx-model-config/v1",
+  "model_name": "deepseek-DeepSeek-R1-Distill-Llama-8B-abliterated",
+  "profile_id": "llama-deepseek-8b-apple-mix-edge",
+  "goal": "balanced",
+  "calibration_status": "VERIFIED",
+  "model_spec": {
+    "model_type": "llama",
+    "family": "llama",
+    "architecture": "dense",
+    "n_layers": 32,
+    "hidden_size": 4096,
+    "head_dim": 128,
+    "n_kv_heads": 8,
+    "n_experts": 0,
+    "est_params_b": 8.03,
+    "disk_safetensors_gb": 16.06
+  },
+  "verified_on": {
+    "model": "huihui-ai/DeepSeek-R1-Distill-Llama-8B-abliterated",
+    "hardware": "Apple M1 Pro 16GB",
+    "bf16_reference": "layer_streamed_exact_bf16_oracle",
+    "disk_mb": 5952.38,
+    "ratio_vs_bf16": 2.698,
+    "am_peak_mb": 6656.72,
+    "mlx_peak_mb": 6651.54,
+    "kv_2k_mb": 82.33,
+    "decode_tok_s_async": 28.6,
+    "kl_16_calib": 0.02242,
+    "top1_16_calib": 1.0,
+    "kl_102_full100": 0.0434,
+    "top1_102_full100": 0.8725,
+    "full100_score": "39/102",
+    "ppl_x_5win": 1.0096,
+    "needle_2k_ok": true,
+    "unload_delta_mb": 0.0
+  },
+  "strict_gate": {
+    "max_kl": 0.05,
+    "max_ppl_x": 1.02,
+    "require_needle_2k": true,
+    "max_unload_delta_mb": 0.05
+  },
+  "config": {
+    "weight_profile": "apple_mix",
+    "front_q6_fraction": 0.35,
+    "group_size": 64,
+    "kv_mode": "adaptive_edge",
+    "edge_layers": 4,
+    "edge_kv_bits": [
+      8,
+      4,
+      64
+    ],
+    "mid_kv_bits": [
+      6,
+      3,
+      128
+    ],
+    "sink_tokens": 4,
+    "compress_after": 256,
+    "prefill_chunk": 128,
+    "async_pipeline": true,
+    "spec_lookup": false,
+    "l1_prefix_entries": 2,
+    "l2_prefix_block_tokens": 256,
+    "mlx_cache_limit_mb": 256,
+    "evict_file_cache": true
+  },
+  "hardware_slug": "apple-m1-pro-16gb"
+}

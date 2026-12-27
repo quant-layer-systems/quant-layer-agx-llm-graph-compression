@@ -1,0 +1,6 @@
+mlx>=0.30.0
+mlx-lm>=0.22.0
+tokenizers>=0.20.0
+safetensors>=0.4.5
+numpy>=1.26.0
+huggingface-hub>=0.28.0
