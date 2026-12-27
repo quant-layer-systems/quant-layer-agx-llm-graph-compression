@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="298" height="26" viewBox="0 0 298 26">
+  <defs>
+    <clipPath id="clip"><rect width="298" height="26" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="130" height="26" fill="#0B0F1A"/>
+    <rect x="130" width="168" height="26" fill="#FAE21B"/>
+  </g>
+  <rect x="0.75" y="0.75" width="296.5" height="24.5" rx="5.5" fill="none" stroke="#FAE21B" stroke-opacity="0.75" stroke-width="1.2"/>
+  <text x="65.0" y="17.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#E8EEF8" letter-spacing="0.6">17-DOMAIN SUITE</text>
+  <text x="214.0" y="17.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#070A12" letter-spacing="0.4">102 DETERMINISTIC Qs</text>
+</svg>

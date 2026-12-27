@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="32" viewBox="0 0 240 32">
+  <defs>
+    <clipPath id="clip"><rect width="240" height="32" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="72" height="32" fill="#0B0F1A"/>
+    <rect x="72" width="168" height="32" fill="#3DF2FF"/>
+  </g>
+  <rect x="0.75" y="0.75" width="238.5" height="30.5" rx="5.5" fill="none" stroke="#3DF2FF" stroke-opacity="0.75" stroke-width="1.2"/>
+  <text x="36.0" y="20.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#E8EEF8" letter-spacing="0.6">◆ LABS</text>
+  <text x="156.0" y="20.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#070A12" letter-spacing="0.4">quantlayersystems.ai</text>
+</svg>

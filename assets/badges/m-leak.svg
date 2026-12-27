@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="26" viewBox="0 0 214 26">
+  <defs>
+    <clipPath id="clip"><rect width="214" height="26" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="130" height="26" fill="#0B0F1A"/>
+    <rect x="130" width="84" height="26" fill="#3DF2FF"/>
+  </g>
+  <rect x="0.75" y="0.75" width="212.5" height="24.5" rx="5.5" fill="none" stroke="#3DF2FF" stroke-opacity="0.75" stroke-width="1.2"/>
+  <text x="65.0" y="17.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#E8EEF8" letter-spacing="0.6">GPU UNLOAD LEAK</text>
+  <text x="172.0" y="17.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#070A12" letter-spacing="0.4">+0.00 MB</text>
+</svg>

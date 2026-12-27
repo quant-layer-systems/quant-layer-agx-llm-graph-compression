@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="283" height="32" viewBox="0 0 283 32">
+  <defs>
+    <clipPath id="clip"><rect width="283" height="32" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="79" height="32" fill="#0B0F1A"/>
+    <rect x="79" width="204" height="32" fill="#8040FF"/>
+  </g>
+  <rect x="0.75" y="0.75" width="281.5" height="30.5" rx="5.5" fill="none" stroke="#8040FF" stroke-opacity="0.75" stroke-width="1.2"/>
+  <text x="39.5" y="20.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#E8EEF8" letter-spacing="0.6">◆ ENGINE</text>
+  <text x="181.0" y="20.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#FFFFFF" letter-spacing="0.4">AGX (AI-Graph-eXperiment)</text>
+</svg>

@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <defs>
+    <linearGradient id="bgHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="50%" stop-color="#0B0F1A"/>
+      <stop offset="100%" stop-color="#140D28"/>
+    </linearGradient>
+    <linearGradient id="holoBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3DF2FF"/>
+      <stop offset="33%" stop-color="#8040FF"/>
+      <stop offset="66%" stop-color="#FF4FC0"/>
+      <stop offset="100%" stop-color="#FAE21B"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121A2E"/>
+      <stop offset="100%" stop-color="#0A0F1D"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1AB8FF"/>
+      <stop offset="100%" stop-color="#3DF2FF"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3DF2FF"/>
+      <stop offset="100%" stop-color="#7BE3A6"/>
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8040FF"/>
+      <stop offset="100%" stop-color="#FF4FC0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB347"/>
+      <stop offset="100%" stop-color="#FAE21B"/>
+    </linearGradient>
+    <linearGradient id="rawRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5A2334"/>
+      <stop offset="100%" stop-color="#8A3048"/>
+    </linearGradient>
+    <linearGradient id="shineSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="clipC1"><rect x="52" y="246" width="194" height="16" rx="8"/></clipPath>
+    <clipPath id="clipC2"><rect x="332" y="246" width="232" height="16" rx="8"/></clipPath>
+    <clipPath id="clipC3"><rect x="612" y="246" width="24" height="16" rx="8"/></clipPath>
+    <clipPath id="clipC4"><rect x="892" y="246" width="228" height="16" rx="8"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Holographic Rail -->
+  <rect width="1200" height="540" rx="18" fill="url(#bgHero)"/>
+  <rect x="1" y="1" width="1198" height="538" rx="17" fill="none" stroke="#3DF2FF" stroke-opacity="0.26" stroke-width="1.5"/>
+  <rect x="28" y="18" width="1144" height="3.5" rx="1.75" fill="url(#holoBar)"/>
+
+  <!-- Animated Holographic Pulse Dot on Top Rail -->
+  <circle cx="28" cy="19.75" r="4" fill="#FFFFFF" filter="url(#neonGlow)">
+    <animate attributeName="cx" values="28;1172;28" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Header -->
+  <text x="36" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#3DF2FF" letter-spacing="2.2">AGX IMPACT AT A GLANCE   ◆   UNCOMPRESSED RAW MODEL VS. AGX COMPRESSED</text>
+  <text x="36" y="81" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F4F7FF">Why AGX? Huge AI Models That Fit, Fly &amp; Never Get Dumber on Everyday Macs</text>
+
+  <!-- Live Verified Pill (Top Right) -->
+  <rect x="962" y="34" width="202" height="26" rx="13" fill="#0B1F2E" stroke="#7BE3A6" stroke-width="1.3"/>
+  <circle cx="980" cy="47" r="4.5" fill="#7BE3A6" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="994" y="51" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#7BE3A6">PROVEN ON 16 GB M1 PRO</text>
+
+  <!-- ====================================================================== -->
+  <!-- CARD 1: 2.46x SMALLER SIZE (FITS IN 16 GB RAM)                         -->
+  <!-- ====================================================================== -->
+  <rect x="36" y="102" width="268" height="274" rx="14" fill="url(#cardBg)" stroke="#3DF2FF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="52" y="128" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#3DF2FF" letter-spacing="1.2">01 · FITS ON YOUR LAPTOP</text>
+  <text x="52" y="168" font-family="-apple-system, Segoe UI, sans-serif" font-size="34" font-weight="900" fill="#3DF2FF">2.46× Smaller</text>
+  <text x="52" y="190" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">Shrinks a 9B model so it fits easily</text>
+  <text x="52" y="206" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">on a 16 GB Mac with zero swap.</text>
+
+  <!-- Uncompressed Bar -->
+  <text x="52" y="232" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#B593A0">RAW UNCOMPRESSED: 18.8 GB (OOM!)</text>
+  <rect x="52" y="238" width="236" height="10" rx="5" fill="#1A1526"/>
+  <rect x="52" y="238" width="236" height="10" rx="5" fill="url(#rawRed)"/>
+
+  <!-- AGX Compressed Bar (Animated Shrink!) -->
+  <text x="52" y="271" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#3DF2FF">WITH AGX: 7.64 GB (-59% DISK)</text>
+  <rect x="52" y="278" width="236" height="16" rx="8" fill="#0B1829" stroke="#3DF2FF" stroke-opacity="0.35"/>
+  <rect x="52" y="278" width="96" height="16" rx="8" fill="url(#cyanGrad)">
+    <animate attributeName="width" values="236;96;96;96;236" keyTimes="0;0.18;0.82;0.92;1" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Plain-English Callout Pill -->
+  <rect x="52" y="310" width="236" height="50" rx="8" fill="#081220" stroke="#3DF2FF" stroke-opacity="0.3"/>
+  <text x="64" y="330" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#7BE3A6">✓ GLM-Z1-9B: 18.8 → 7.64 GB</text>
+  <text x="64" y="348" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8D3EB">✓ GPU Memory Leak: +0.00 MB</text>
+
+  <!-- ====================================================================== -->
+  <!-- CARD 2: 2.38x FASTER ANSWERS                                           -->
+  <!-- ====================================================================== -->
+  <rect x="316" y="102" width="268" height="274" rx="14" fill="url(#cardBg)" stroke="#7BE3A6" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="332" y="128" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#7BE3A6" letter-spacing="1.2">02 · STREAMING SPEED</text>
+  <text x="332" y="168" font-family="-apple-system, Segoe UI, sans-serif" font-size="34" font-weight="900" fill="#7BE3A6">2.38× Faster</text>
+  <text x="332" y="190" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">Less data to read from RAM means</text>
+  <text x="332" y="206" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">answers stream over twice as fast.</text>
+
+  <!-- Uncompressed Bar -->
+  <text x="332" y="232" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#B593A0">RAW BF16 SPEED: 1.00× (86 tok/s)</text>
+  <rect x="332" y="238" width="236" height="10" rx="5" fill="#1A1526"/>
+  <rect x="332" y="238" width="99" height="10" rx="5" fill="url(#rawRed)"/>
+
+  <!-- AGX Speed Bar (Animated Boost!) -->
+  <text x="332" y="271" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#7BE3A6">WITH AGX: 2.38× (205.9 tok/s!)</text>
+  <rect x="332" y="278" width="236" height="16" rx="8" fill="#0B1E1A" stroke="#7BE3A6" stroke-opacity="0.35"/>
+  <rect x="332" y="278" width="236" height="16" rx="8" fill="url(#greenGrad)">
+    <animate attributeName="width" values="99;236;236;236;99" keyTimes="0;0.18;0.82;0.92;1" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Plain-English Callout Pill -->
+  <rect x="332" y="310" width="236" height="50" rx="8" fill="#081A18" stroke="#7BE3A6" stroke-opacity="0.3"/>
+  <text x="344" y="330" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#7BE3A6">✓ Qwen3-4B Coder: 44.2 tok/s</text>
+  <text x="344" y="348" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8D3EB">✓ Native Apple MLX (0 shaders)</text>
+
+  <!-- ====================================================================== -->
+  <!-- CARD 3: 46x FASTER LONG CODE CHATS                                     -->
+  <!-- ====================================================================== -->
+  <rect x="596" y="102" width="268" height="274" rx="14" fill="url(#cardBg)" stroke="#FF4FC0" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="612" y="128" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#FF4FC0" letter-spacing="1.2">03 · INSTANT BIG PROMPTS</text>
+  <text x="612" y="168" font-family="-apple-system, Segoe UI, sans-serif" font-size="34" font-weight="900" fill="#FF4FC0">46× Less Wait</text>
+  <text x="612" y="190" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">Stops 90-second freezes on huge</text>
+  <text x="612" y="206" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">16K-token editor prompts.</text>
+
+  <!-- Uncompressed Wait Bar -->
+  <text x="612" y="232" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#B593A0">COLD 16K RE-READ: 92.3s (+565MB)</text>
+  <rect x="612" y="238" width="236" height="10" rx="5" fill="#1A1526"/>
+  <rect x="612" y="238" width="236" height="10" rx="5" fill="url(#rawRed)"/>
+
+  <!-- AGX Wait Bar (Animated Drop to 2s!) -->
+  <text x="612" y="271" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#FF4FC0">WITH AGX L1/L2: 2.01s (2.4ms SSD)</text>
+  <rect x="612" y="278" width="236" height="16" rx="8" fill="#1F0E26" stroke="#FF4FC0" stroke-opacity="0.35"/>
+  <rect x="612" y="278" width="16" height="16" rx="8" fill="url(#pinkGrad)">
+    <animate attributeName="width" values="236;16;16;16;236" keyTimes="0;0.18;0.82;0.92;1" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Plain-English Callout Pill -->
+  <rect x="612" y="310" width="236" height="50" rx="8" fill="#1A0B20" stroke="#FF4FC0" stroke-opacity="0.3"/>
+  <text x="624" y="330" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#FF4FC0">✓ 3.26× Smaller KV Memory Cache</text>
+  <text x="624" y="348" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8D3EB">✓ Auto-Compresses Repeat Paths</text>
+
+  <!-- ====================================================================== -->
+  <!-- CARD 4: ZERO SMARTNESS LOSS (98.0% MATCH)                              -->
+  <!-- ====================================================================== -->
+  <rect x="876" y="102" width="288" height="274" rx="14" fill="url(#cardBg)" stroke="#FAE21B" stroke-opacity="0.75" stroke-width="1.5"/>
+  <text x="892" y="128" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#FAE21B" letter-spacing="1.2">04 · ZERO BRAIN DAMAGE</text>
+  <text x="892" y="168" font-family="-apple-system, Segoe UI, sans-serif" font-size="34" font-weight="900" fill="#FAE21B">98.0% Match</text>
+  <text x="892" y="190" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">Checked mathematically against</text>
+  <text x="892" y="206" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#D2D9EC">the original — if dumber, rejected!</text>
+
+  <!-- Unverified Quant Risk Bar -->
+  <text x="892" y="232" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#B593A0">BLIND QUANTS: GUESSING (NO PROOF)</text>
+  <rect x="892" y="238" width="256" height="10" rx="5" fill="#1A1526"/>
+  <rect x="892" y="238" width="132" height="10" rx="5" fill="url(#rawRed)"/>
+
+  <!-- AGX Verified Match Bar -->
+  <text x="892" y="271" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#FAE21B">AGX GATE: 98.0% TOP-1 (KL 0.0071)</text>
+  <rect x="892" y="278" width="256" height="16" rx="8" fill="#211C0A" stroke="#FAE21B" stroke-opacity="0.35"/>
+  <rect x="892" y="278" width="251" height="16" rx="8" fill="url(#goldGrad)">
+    <animate attributeName="width" values="180;251;251;251;180" keyTimes="0;0.18;0.82;0.92;1" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Plain-English Callout Pill -->
+  <rect x="892" y="310" width="256" height="50" rx="8" fill="#1B170A" stroke="#FAE21B" stroke-opacity="0.35"/>
+  <text x="904" y="330" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#FAE21B">✓ Tested Across 17 Domains (102 Qs)</text>
+  <text x="904" y="348" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#C8D3EB">✓ 2K Needle Recall: 100% PASS</text>
+
+  <!-- ====================================================================== -->
+  <!-- BOTTOM ANIMATED PLAIN-ENGLISH FLOW STRIP                               -->
+  <!-- ====================================================================== -->
+  <rect x="36" y="394" width="1128" height="104" rx="14" fill="#0B1122" stroke="url(#holoBar)" stroke-opacity="0.7" stroke-width="1.4"/>
+  <text x="54" y="418" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#3DF2FF" letter-spacing="1.4">IN PLAIN ENGLISH — HOW AGX TURNS A GIANT SLOW MODEL INTO A FAST LAPTOP ENGINE:</text>
+
+  <!-- Animated Energy Line Behind 4 Steps -->
+  <line x1="120" y1="458" x2="1080" y2="458" stroke="#3DF2FF" stroke-opacity="0.3" stroke-width="2.5" stroke-dasharray="6,6"/>
+  <circle cx="120" cy="458" r="5.5" fill="#3DF2FF" filter="url(#neonGlow)">
+    <animate attributeName="cx" values="120;1080" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="458" r="4" fill="#FAE21B" filter="url(#neonGlow)">
+    <animate attributeName="cx" values="120;1080" begin="2.1s" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 4 Plain-English Step Pills -->
+  <rect x="54" y="434" width="246" height="48" rx="9" fill="#13182B" stroke="#8A3048" stroke-width="1.3"/>
+  <text x="177" y="454" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF">1. Raw HuggingFace Model</text>
+  <text x="177" y="472" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#D5A6B4">18.8 GB · Slow · Crashes 16 GB</text>
+
+  <rect x="334" y="434" width="246" height="48" rx="9" fill="#102136" stroke="#3DF2FF" stroke-width="1.3"/>
+  <text x="457" y="454" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="800" fill="#3DF2FF">2. Shrink Weights &amp; Memory</text>
+  <text x="457" y="472" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#D2E8FF">2.46× Disk · 3.26× Smaller KV</text>
+
+  <rect x="614" y="434" width="246" height="48" rx="9" fill="#1D1336" stroke="#FF4FC0" stroke-width="1.3"/>
+  <text x="737" y="454" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="800" fill="#FF4FC0">3. Shorten Repeated Prompts</text>
+  <text x="737" y="472" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#F0D0FF">[[Gk]] Aliases + 2.4ms SSD Cache</text>
+
+  <rect x="894" y="434" width="252" height="48" rx="9" fill="#231D0B" stroke="#FAE21B" stroke-width="1.4"/>
+  <text x="1020" y="454" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="800" fill="#FAE21B">4. Prove Same Smartness</text>
+  <text x="1020" y="472" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#FFF1B8">98% Match · 44–206 tok/s · 0 Leak</text>
+
+  <!-- Footer -->
+  <text x="36" y="523" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#9AA3B5">ALL NUMBERS MEASURED ON REAL APPLE M1 PRO 16 GB SILICON VS. UNTOUCHED BF16</text>
+  <text x="1164" y="523" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#C9A24B">QUANTLAYERSYSTEMS.AI · LABS   ◆   APACHE-2.0</text>
+</svg>

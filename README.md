@@ -18,19 +18,21 @@
 
 <br/><br/>
 
-[![quantlayersystems.ai · Labs](https://img.shields.io/badge/%E2%97%86%20LABS-quantlayersystems.ai-3DF2FF?style=for-the-badge&labelColor=0B0F1A)](https://quantlayersystems.ai)
-[![Engine: AGX (AI-Graph-eXperiment)](https://img.shields.io/badge/%E2%97%86%20ENGINE-AGX%20(AI--Graph--eXperiment)-8040FF?style=for-the-badge&labelColor=0B0F1A)](#01--the-original-idea)
-[![Parent: quantlayersystems.com](https://img.shields.io/badge/%E2%97%86%20PARENT-quantlayersystems.com-C9A24B?style=for-the-badge&labelColor=0B0F1A)](https://quantlayersystems.com)
+<a href="https://quantlayersystems.ai"><img src="assets/badges/hero-labs.svg" alt="quantlayersystems.ai · Labs" /></a>
+<a href="#01--the-original-idea"><img src="assets/badges/hero-engine.svg" alt="Engine: AGX (AI-Graph-eXperiment)" /></a>
+<a href="https://quantlayersystems.com"><img src="assets/badges/hero-parent.svg" alt="Parent: quantlayersystems.com" /></a>
 
 <br/>
 
-[![Smartness Gate: KL <= 0.05](https://img.shields.io/badge/SMARTNESS%20GATE-KL%20%E2%89%A4%200.05-3DF2FF?style=flat-square&labelColor=0B0F1A)](#04--verified-real-silicon-proofs)
-[![GLM-Z1-9B: KL 0.0071 · 98.0% Top-1](https://img.shields.io/badge/GLM--Z1--9B-KL%200.0071%20%C2%B7%2098.0%25%20TOP--1-FAE21B?style=flat-square&labelColor=0B0F1A)](#04--verified-real-silicon-proofs)
-[![BF16 Oracle Peak: < 1.74 GB GPU](https://img.shields.io/badge/8B--9B%20BF16%20ORACLE-%3C%201.74%20GB%20GPU-FF4FC0?style=flat-square&labelColor=0B0F1A)](#03--how-calibration-testing-works)
-[![GPU Unload Leak: +0.00 MB](https://img.shields.io/badge/GPU%20UNLOAD%20LEAK-%2B0.00%20MB-3DF2FF?style=flat-square&labelColor=0B0F1A)](#04--verified-real-silicon-proofs)
-[![Rust Orchestrator: 0 External Crates](https://img.shields.io/badge/RUST%20ORCHESTRATOR-0%20EXTERNAL%20CRATES-FFB347?style=flat-square&labelColor=0B0F1A)](#02--why-this-compression-stack-stands-alone)
-[![Metal Shaders: 0 Custom (Native MLX)](https://img.shields.io/badge/METAL%20SHADERS-0%20CUSTOM%20(NATIVE%20MLX)-8040FF?style=flat-square&labelColor=0B0F1A)](#02--why-this-compression-stack-stands-alone)
-[![17-Domain Suite: 102 Deterministic Qs](https://img.shields.io/badge/17--DOMAIN%20SUITE-102%20DETERMINISTIC%20Qs-FAE21B?style=flat-square&labelColor=0B0F1A)](#05--17-domain-effectiveness-proof)
+<a href="#04--verified-real-silicon-proofs"><img src="assets/badges/m-kl.svg" alt="Smartness Gate: KL <= 0.05" /></a>
+<a href="#04--verified-real-silicon-proofs"><img src="assets/badges/m-glm9b.svg" alt="GLM-Z1-9B: KL 0.0071 · 98.0% Top-1" /></a>
+<a href="#04--verified-real-silicon-proofs"><img src="assets/badges/m-qwen4b.svg" alt="Qwen3-4B: 63/102 · 44.2 tok/s" /></a>
+<a href="#03--how-calibration-testing-works"><img src="assets/badges/m-oracle.svg" alt="BF16 Oracle: < 1.74 GB GPU Peak" /></a>
+
+<a href="#04--verified-real-silicon-proofs"><img src="assets/badges/m-leak.svg" alt="GPU Unload Leak: +0.00 MB" /></a>
+<a href="#02--why-this-compression-stack-stands-alone"><img src="assets/badges/m-rust.svg" alt="Rust Kernel: 0 External Crates" /></a>
+<a href="#02--why-this-compression-stack-stands-alone"><img src="assets/badges/m-metal.svg" alt="Metal Shaders: 0 Custom (Native MLX)" /></a>
+<a href="#05--17-domain-effectiveness-proof"><img src="assets/badges/m-domains.svg" alt="17-Domain Suite: 102 Deterministic Qs" /></a>
 
 <br/>
 
@@ -45,6 +47,18 @@
 [VIII · CONTRIBUTE & STAR ⭐](#08--contribute-your-silicon--star-the-repo)
 
 </div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/agx-highlights.svg" alt="AGX Animated Impact Highlights — Uncompressed Raw Model vs. AGX Compressed in Plain English" width="100%" />
+</div>
+
+> **In Plain English — What AGX Does For You (Zero Jargon):**
+> - **Fits big AI models on an everyday laptop:** Shrinks an `18.8 GB` 9B model down to **`7.64 GB`** (**`2.46×` smaller**) so it runs on a `16 GB` Mac without crashing or touching SSD swap — and cleans up **`+0.00 MB`** when unloaded.
+> - **Answers stream `2.38×` faster:** Less memory traffic per word means faster replies (`44.2 tok/s` on our 4B coder, up to `205.9 tok/s` on 0.6B) using Apple's built-in Metal math.
+> - **No 90-second freezes on big codebases:** Saves your repeating `16K`-token project instructions to RAM (`2.01s`, **`46×` faster**) and SSD (`2.4 ms` reload), while auto-shortening repetitive file paths (`[[Gk]]`) behind the scenes.
+> - **Never silently makes the AI dumber:** Unlike blind downloads, AGX checks every compressed model mathematically against the untouched original (**`98.0%` identical top answers**, `102` questions across `17` domains) — if a compressed model fails, AGX automatically refuses it.
 
 <br/>
 
@@ -404,7 +418,7 @@ Whether you run an **Apple M2 / M3 / M4 / M5 (`24 GB`, `36 GB`, `48 GB`, `64 GB`
 ### ⭐ If AGX Saved You RAM, Swap, or Smartness — Drop a Star! ⭐
 
 <a href="https://github.com/quant-layer-systems/quant-layer-agx-llm-graph-compression">
-  <img src="https://img.shields.io/badge/%E2%98%85%20DROP%20A%20STAR-quant--layer--agx--llm--graph--compression-FAE21B?style=for-the-badge&labelColor=0B0F1A" alt="Star quant-layer-agx-llm-graph-compression on GitHub" />
+  <img src="assets/badges/cta-star.svg" alt="Star quant-layer-agx-llm-graph-compression on GitHub" />
 </a>
 
 <br/><br/>
@@ -419,10 +433,10 @@ Whether you run an **Apple M2 / M3 / M4 / M5 (`24 GB`, `36 GB`, `48 GB`, `64 GB`
 
 <br/>
 
-[![Explore quantlayersystems.ai · Labs](https://img.shields.io/badge/%E2%97%86%20EXPLORE-quantlayersystems.ai%20%C2%B7%20LABS-3DF2FF?style=for-the-badge&labelColor=0B0F1A)](https://quantlayersystems.ai/labs/)
-[![ServedTruth Domains](https://img.shields.io/badge/%E2%97%86%20BENCHMARKS-SERVEDTRUTH%20DOMAINS-8040FF?style=for-the-badge&labelColor=0B0F1A)](https://quantlayersystems.ai/domains/)
-[![Enter the Asylum](https://img.shields.io/badge/%E2%97%86%20FIELD%20GUIDE-MODEL%20ANATOMY%20ASYLUM-FF4FC0?style=for-the-badge&labelColor=0B0F1A)](https://quantlayersystems.ai/asylum/)
-[![Quant Layer Systems](https://img.shields.io/badge/%E2%97%86%20FIRM-quantlayersystems.com-C9A24B?style=for-the-badge&labelColor=0B0F1A)](https://quantlayersystems.com)
+<a href="https://quantlayersystems.ai/labs/"><img src="assets/badges/foot-labs.svg" alt="Explore quantlayersystems.ai · Labs" /></a>
+<a href="https://quantlayersystems.ai/domains/"><img src="assets/badges/foot-domains.svg" alt="ServedTruth Domains" /></a>
+<a href="https://quantlayersystems.ai/asylum/"><img src="assets/badges/foot-asylum.svg" alt="Enter the Asylum" /></a>
+<a href="https://quantlayersystems.com"><img src="assets/badges/foot-firm.svg" alt="Quant Layer Systems" /></a>
 
 </div>
 
